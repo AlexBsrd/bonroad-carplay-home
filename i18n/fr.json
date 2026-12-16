@@ -1,0 +1,2862 @@
+[
+ {
+  "ctx": "AecDelayForm",
+  "src": "Reboot",
+  "tr": "Redémarrer"
+ },
+ {
+  "ctx": "AecDelayForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "AecDelayForm",
+  "src": "Start Auto AEC",
+  "tr": "Démarrer l'AEC auto"
+ },
+ {
+  "ctx": "AudioPlayForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "BaseControl",
+  "src": "Device Not Supported!",
+  "tr": "Appareil non pris en charge !"
+ },
+ {
+  "ctx": "CarPlayIconForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "BT MUSIC",
+  "tr": "MUSIQUE BLUETOOTH"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "BT Music",
+  "tr": "Musique Bluetooth"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "Home",
+  "tr": "Accueil"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "SCREEN OFF",
+  "tr": "ÉTEINDRE L'ÉCRAN"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "Screen off",
+  "tr": "Éteindre l'écran"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "Setup",
+  "tr": "Réglages"
+ },
+ {
+  "ctx": "ComLoadingForm",
+  "src": "Loading...",
+  "tr": "Chargement…"
+ },
+ {
+  "ctx": "DeviceControlForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "FileListForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "FilePhotoListForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "FileTypeSwitchForm",
+  "src": "Photo",
+  "tr": "Photo"
+ },
+ {
+  "ctx": "HomeView",
+  "src": "Upgrading:",
+  "tr": "Mise à jour :"
+ },
+ {
+  "ctx": "IpodFrom",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "MicrophoneTestForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "NcmTestForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "PhotoPlayForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "QObject",
+  "src": " 1. For CarPlay/HiCar/AndroidAuto use only. \n 2. Please use your phone to directly connect to the original car's Bluetooth. \n 3. Please reconnect CarPlay/HiCar/AndroidAuto.",
+  "tr": " 1. Uniquement pour CarPlay/HiCar/Android Auto.\n 2. Connectez le téléphone directement au Bluetooth d'origine de la voiture.\n 3. Reconnectez ensuite CarPlay/HiCar/Android Auto."
+ },
+ {
+  "ctx": "QObject",
+  "src": "(For Aftermarket Camera)",
+  "tr": "(caméra de seconde monte)"
+ },
+ {
+  "ctx": "QObject",
+  "src": "AUX Activation",
+  "tr": "Activation de l'AUX"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Aftermarket Camera",
+  "tr": "Caméra de seconde monte"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Aircondition Type",
+  "tr": "Type de climatisation"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Auto Anwser",
+  "tr": "Réponse automatique"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Auto Connect",
+  "tr": "Connexion automatique"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Auto Switch to AUX",
+  "tr": "Basculer automatiquement sur AUX"
+ },
+ {
+  "ctx": "QObject",
+  "src": "BT Music",
+  "tr": "Musique Bluetooth"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Bluetooth Transmitter",
+  "tr": "Émetteur Bluetooth"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Break",
+  "tr": "Déconnecter"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Brightness",
+  "tr": "Luminosité"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Bt Discoverable",
+  "tr": "Visible en Bluetooth"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Call Echo Cancellation",
+  "tr": "Annulation d'écho (appels)"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Camera Format",
+  "tr": "Format de la caméra"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Camera Type",
+  "tr": "Type de caméra"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Car Settings",
+  "tr": "Réglages véhicule"
+ },
+ {
+  "ctx": "QObject",
+  "src": "CarPlay/AndroidAuto/HiCar... is connected. Can't enter Bluetooth",
+  "tr": "CarPlay/Android Auto/HiCar est connecté : Bluetooth indisponible"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Channel(Reboot Required)",
+  "tr": "Canal (redémarrage nécessaire)"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Chromaticity",
+  "tr": "Chromaticité"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Click \"Start Auto AEC\" button, will generate beep. Wait 20 seconds for estimation!",
+  "tr": "Touchez « Démarrer l'AEC auto » : un bip retentit. Patientez 20 secondes pendant la mesure."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Close",
+  "tr": "Fermer"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Connect",
+  "tr": "Connecter"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Connect to AirPlay",
+  "tr": "Se connecter à AirPlay"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Connect to Android Auto",
+  "tr": "Se connecter à Android Auto"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Connect to AutoLink",
+  "tr": "Se connecter à AutoLink"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Connect to Bluetooth",
+  "tr": "Se connecter en Bluetooth"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Connect to CarPlay",
+  "tr": "Se connecter à CarPlay"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Connect to HiCar",
+  "tr": "Se connecter à HiCar"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Connected",
+  "tr": "Connecté"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Current Delay:  ",
+  "tr": "Délai actuel :  "
+ },
+ {
+  "ctx": "QObject",
+  "src": "Day Dimmer Level",
+  "tr": "Luminosité de jour"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Delete",
+  "tr": "Supprimer"
+ },
+ {
+  "ctx": "QObject",
+  "src": "DisConnected",
+  "tr": "Déconnecté"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Display",
+  "tr": "Affichage"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Display Off",
+  "tr": "Écran éteint"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Door locked",
+  "tr": "Portes verrouillées"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Door unlocked",
+  "tr": "Portes déverrouillées"
+ },
+ {
+  "ctx": "QObject",
+  "src": "EXISTS",
+  "tr": "PRÉSENT"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Error: Updatelogo.png resolution larger than screen resolution.",
+  "tr": "Erreur : la résolution d'Updatelogo.png dépasse celle de l'écran."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Factory Reset",
+  "tr": "Réinitialisation d'usine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "For Wired Connection ",
+  "tr": "Connexion filaire "
+ },
+ {
+  "ctx": "QObject",
+  "src": "For Wireless Connection",
+  "tr": "Connexion sans fil"
+ },
+ {
+  "ctx": "QObject",
+  "src": "For wireless connection, please scan the QR code below and follow the instructions",
+  "tr": "Pour la connexion sans fil, scannez le QR code ci-dessous et suivez les instructions"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Front Camera Mirror",
+  "tr": "Inverser l'image de la caméra avant"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Front Door Setting",
+  "tr": "Réglage des portes avant"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Front Radar",
+  "tr": "Capteurs avant"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Front-view Time",
+  "tr": "Durée de la vue avant"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Headlamp Detection",
+  "tr": "Détection des phares"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Import factory configuration success!",
+  "tr": "Configuration d'usine importée !"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Insert USB",
+  "tr": "Insérez une clé USB"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Language",
+  "tr": "Langue"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Left Speaker Mix Audio",
+  "tr": "Mixage audio sur le haut-parleur gauche"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Loading...",
+  "tr": "Chargement…"
+ },
+ {
+  "ctx": "QObject",
+  "src": "MCU upgrade",
+  "tr": "Mise à jour du MCU"
+ },
+ {
+  "ctx": "QObject",
+  "src": "NOT EXISTS",
+  "tr": "ABSENT"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Night Dimmer Level",
+  "tr": "Luminosité de nuit"
+ },
+ {
+  "ctx": "QObject",
+  "src": "No Device",
+  "tr": "Aucun appareil"
+ },
+ {
+  "ctx": "QObject",
+  "src": "No Device Connected",
+  "tr": "Aucun appareil connecté"
+ },
+ {
+  "ctx": "QObject",
+  "src": "No Signal",
+  "tr": "Aucun signal"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Not Ready",
+  "tr": "Pas prêt"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Note: Please install Android Auto application from Google PlayStore on your Android phone, and choose \"Android Auto\" from \"Setup - Smart Phone List\" before using Android Auto",
+  "tr": "Remarque : installez Android Auto depuis le Google Play Store sur votre téléphone Android, puis choisissez « Android Auto » dans Réglages > Liste des smartphones avant de l'utiliser."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Note: Please install AutoLink application from Google PlayStore on your phone. and choose AutoLink from Setup - Smart phone - AutoLink before using AutoLink",
+  "tr": "Remarque : installez AutoLink depuis le Google Play Store sur votre téléphone, puis choisissez AutoLink dans Réglages > Smartphone > AutoLink avant de l'utiliser."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Note: Wireless Connection only support Android 11 or above system and 5Ghz WiFi Android phone.",
+  "tr": "Remarque : la connexion sans fil nécessite un téléphone sous Android 11 ou plus récent, avec Wi-Fi 5 GHz."
+ },
+ {
+  "ctx": "QObject",
+  "src": "OEM Car Info",
+  "tr": "Infos véhicule d'origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "OEM Navi System",
+  "tr": "Navigation d'origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "OEM Vehicle System",
+  "tr": "Système d'origine du véhicule"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Original Camera",
+  "tr": "Caméra d'origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Original Camera Exit Delay Time",
+  "tr": "Délai de sortie de la caméra d'origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Original Car's Screen Resolution",
+  "tr": "Résolution de l'écran d'origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Original car interface",
+  "tr": "Interface d'origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Other",
+  "tr": "Autre"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Parkline OnOff",
+  "tr": "Lignes de stationnement"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Phone",
+  "tr": "Téléphone"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Please choose AirPlay from Setup - Smart Phone List before using AirPlay",
+  "tr": "Choisissez AirPlay dans Réglages > Liste des smartphones avant d'utiliser AirPlay"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Please choose CarPlay from Setup - Smart phone List before using CarPlay",
+  "tr": "Choisissez CarPlay dans Réglages > Liste des smartphones avant d'utiliser CarPlay"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Please choose HiCar from Setup - Smart phone List before using HiCar",
+  "tr": "Choisissez HiCar dans Réglages > Liste des smartphones avant d'utiliser HiCar"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Please click HiCar icon on home screen. Open bluetooth on your phone. Hold your phone close to the head unit and enter conect pin code",
+  "tr": "Touchez l'icône HiCar sur l'accueil. Activez le Bluetooth du téléphone, approchez-le de l'écran et saisissez le code PIN affiché"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Please connect your HuaWei phone to this device via a high-quality data cable.",
+  "tr": "Connectez votre téléphone Huawei à l'écran avec un câble de données de bonne qualité."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Please connect your iPhone to this device via a high-quality data cable.",
+  "tr": "Connectez votre iPhone à l'écran avec un câble de données de bonne qualité."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Please use a high-quality data cable to connect with your Android phone, and confirm the authorization request on your phone.",
+  "tr": "Connectez votre téléphone Android avec un câble de données de bonne qualité, puis acceptez la demande d'autorisation sur le téléphone."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Please use your Android phone to search this device Bluetooth which name \"Car****\" and confirm the authorization request on your phone.",
+  "tr": "Sur votre téléphone Android, recherchez l'appareil Bluetooth « Car**** » et acceptez la demande d'appairage."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Please use your iPhone to search this device Bluetooth which name \"CAR-****\" and confirm the authorization request on your iPhone.",
+  "tr": "Sur votre iPhone, recherchez l'appareil Bluetooth « CAR-**** » et acceptez la demande d'appairage."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Rear Door Setting",
+  "tr": "Réglage des portes arrière"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Reboot",
+  "tr": "Redémarrer"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Reverse Camera Mirror",
+  "tr": "Inverser l'image de la caméra de recul"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Reverse Mute",
+  "tr": "Couper le son en marche arrière"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Reversing Settings",
+  "tr": "Réglages de marche arrière"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Right Drive",
+  "tr": "Conduite à droite"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Ringtone",
+  "tr": "Sonnerie"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Rock",
+  "tr": "Rock"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Saturation",
+  "tr": "Saturation"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Seat belt fastened",
+  "tr": "Ceinture bouclée"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Seat belt unfastened",
+  "tr": "Ceinture débouclée"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Setup",
+  "tr": "Réglages"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Smart Phone",
+  "tr": "Smartphone"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Smart Phone List",
+  "tr": "Liste des smartphones"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Step 1: Please choose \"AirPlay\" from \"Settings - Smart Phone List\"",
+  "tr": "Étape 1 : choisissez « Recopie iOS » dans Réglages > Liste des smartphones"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Step 1: Please choose \"AutoLink\" from \"Setting - Smart Phone List\".",
+  "tr": "Étape 1 : choisissez « AutoLink » dans Réglages > Liste des smartphones."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Step 1: Please use your iPhone to search the device WiFi name \"CAR-****\" and connect to it.",
+  "tr": "Étape 1 : sur votre iPhone, connectez-vous au Wi-Fi de l'écran « CAR-**** »."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Step 2: If you need a password, please enter \"66668888\", and select \"****-AirPlay\" in Screen Mirroring from your iPhone.",
+  "tr": "Étape 2 : si un mot de passe est demandé, saisissez « 66668888 », puis choisissez « ****-AirPlay » dans Recopie de l'écran sur l'iPhone."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Step 2: Please connect your android phone to this device via hight-quality data cable and confirm the authorization request on android phone.",
+  "tr": "Étape 2 : connectez votre téléphone Android à l'écran avec un câble de données de bonne qualité et acceptez la demande d'autorisation."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Swap Left and Right",
+  "tr": "Inverser gauche et droite"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Swap Next/Prev Song",
+  "tr": "Inverser morceau suivant/précédent"
+ },
+ {
+  "ctx": "QObject",
+  "src": "System",
+  "tr": "Système"
+ },
+ {
+  "ctx": "QObject",
+  "src": "System Update",
+  "tr": "Mise à jour du système"
+ },
+ {
+  "ctx": "QObject",
+  "src": "System Version",
+  "tr": "Version du système"
+ },
+ {
+  "ctx": "QObject",
+  "src": "This setting will take effect after reboot",
+  "tr": "Ce réglage s'appliquera après le redémarrage"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Update Boot Logo success, please reboot system!",
+  "tr": "Logo de démarrage mis à jour, redémarrez le système !"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Use Car's BT Channel",
+  "tr": "Utiliser le canal Bluetooth de la voiture"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Use External Microphone",
+  "tr": "Utiliser un micro externe"
+ },
+ {
+  "ctx": "QObject",
+  "src": "User Update",
+  "tr": "Mise à jour du logiciel"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Voice",
+  "tr": "Voix"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Welcome To ",
+  "tr": "Bienvenue "
+ },
+ {
+  "ctx": "QObject",
+  "src": "Wifi Name:",
+  "tr": "Nom du Wi-Fi :"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Wifi Password:",
+  "tr": "Mot de passe Wi-Fi :"
+ },
+ {
+  "ctx": "RearFilterForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "SetupBtForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "SetupBtPairedForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "SetupBtSearchForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "SetupDisplayForm",
+  "src": "Brightness",
+  "tr": "Luminosité"
+ },
+ {
+  "ctx": "SetupDisplayForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "SetupEqForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "SetupEqView",
+  "src": "Classic",
+  "tr": "Classique"
+ },
+ {
+  "ctx": "SetupEqView",
+  "src": "Custom",
+  "tr": "Personnalisé"
+ },
+ {
+  "ctx": "SetupEqView",
+  "src": "Electric",
+  "tr": "Électrique"
+ },
+ {
+  "ctx": "SetupEqView",
+  "src": "Pop",
+  "tr": "Pop"
+ },
+ {
+  "ctx": "SetupEqView",
+  "src": "Rock",
+  "tr": "Rock"
+ },
+ {
+  "ctx": "SetupEqView",
+  "src": "Soft",
+  "tr": "Doux"
+ },
+ {
+  "ctx": "SetupEqView",
+  "src": "Standard",
+  "tr": "Standard"
+ },
+ {
+  "ctx": "SetupParkline",
+  "src": "Close",
+  "tr": "Fermer"
+ },
+ {
+  "ctx": "SetupSystemVer",
+  "src": "MCU Version:",
+  "tr": "Version du MCU :"
+ },
+ {
+  "ctx": "SetupSystemVer",
+  "src": "Software Version: ",
+  "tr": "Version du logiciel : "
+ },
+ {
+  "ctx": "SetupVersionForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "SetupViewForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "SetupViewForm",
+  "src": "System",
+  "tr": "Système"
+ },
+ {
+  "ctx": "SpeakerTestForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "TimeCorrectionForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "TitleLayout",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "Do you want to erase all data and reboot?",
+  "tr": "Effacer toutes les données et redémarrer ?"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "Do you want to reboot system?",
+  "tr": "Redémarrer le système ?"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "Factory Reset\n",
+  "tr": "Réinitialisation d'usine\n"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "Found upgrade file, Want to upgrade now?",
+  "tr": "Mise à jour trouvée. L'installer maintenant ?"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "MCU Upgrade\n",
+  "tr": "Mise à jour du MCU\n"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "Not found upgrade.bin!",
+  "tr": "upgrade.bin introuvable !"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "Upgrading:",
+  "tr": "Mise à jour :"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "Verify Failed",
+  "tr": "Échec de la vérification"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "Verify Pass",
+  "tr": "Vérification réussie"
+ },
+ {
+  "ctx": "VideoControl",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "btSendViewForm",
+  "src": "Device Name:",
+  "tr": "Nom de l'appareil :"
+ },
+ {
+  "ctx": "btSetupForm",
+  "src": "Auto Anwser:",
+  "tr": "Réponse automatique :"
+ },
+ {
+  "ctx": "btSetupForm",
+  "src": "Auto Connect:",
+  "tr": "Connexion automatique :"
+ },
+ {
+  "ctx": "btSetupForm",
+  "src": "Bt Discoverable:",
+  "tr": "Visible en Bluetooth :"
+ },
+ {
+  "ctx": "btSetupForm",
+  "src": "Device name:",
+  "tr": "Nom de l'appareil :"
+ },
+ {
+  "ctx": "btSetupForm",
+  "src": "Devices List:",
+  "tr": "Liste des appareils :"
+ },
+ {
+  "ctx": "btSetupForm",
+  "src": "Setup",
+  "tr": "Réglages"
+ },
+ {
+  "ctx": "switchForm",
+  "src": "Setup",
+  "tr": "Réglages"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "Media",
+  "tr": "Média"
+ },
+ {
+  "ctx": "DiscWidget",
+  "src": "Audio",
+  "tr": "Audio"
+ },
+ {
+  "ctx": "FileTypeSwitchForm",
+  "src": "Audio",
+  "tr": "Audio"
+ },
+ {
+  "ctx": "MediaVideoPlay",
+  "src": "Audio",
+  "tr": "Audio"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Audio",
+  "tr": "Audio"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Contrast",
+  "tr": "Contraste"
+ },
+ {
+  "ctx": "QObject",
+  "src": "For Wired Connection",
+  "tr": "Connexion filaire"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Media",
+  "tr": "Média"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Show",
+  "tr": "Afficher"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Step 2: Please connect your iPhone to this device via a high-quality data cable, and confirm the authorization request on the iPhone.",
+  "tr": "Étape 2 : connectez votre iPhone à l'écran avec un câble de données de bonne qualité et acceptez la demande d'autorisation."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Volume",
+  "tr": "Volume"
+ },
+ {
+  "ctx": "AudioAdjusterForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "AudioPlayForm",
+  "src": "EQ",
+  "tr": "Égaliseur"
+ },
+ {
+  "ctx": "CarLifeAppleForm",
+  "src": "WIFI",
+  "tr": "Wi-Fi"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "Bluetooth",
+  "tr": "Bluetooth"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "HOME",
+  "tr": "ACCUEIL"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "SETUP",
+  "tr": "RÉGLAGES"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "Settings",
+  "tr": "Réglages"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "home",
+  "tr": "accueil"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "setup",
+  "tr": "réglages"
+ },
+ {
+  "ctx": "ComVolumeForm",
+  "src": "volume",
+  "tr": "volume"
+ },
+ {
+  "ctx": "DiscWidget",
+  "src": "OFF",
+  "tr": "DÉSACTIVÉ"
+ },
+ {
+  "ctx": "FileListForm",
+  "src": "Playing",
+  "tr": "Lecture en cours"
+ },
+ {
+  "ctx": "FileTypeSwitchForm",
+  "src": "Video",
+  "tr": "Vidéo"
+ },
+ {
+  "ctx": "GotoPlayForm",
+  "src": "Cancel",
+  "tr": "Annuler"
+ },
+ {
+  "ctx": "IpodFrom",
+  "src": "Playing",
+  "tr": "Lecture en cours"
+ },
+ {
+  "ctx": "MediaVideoPlay",
+  "src": "OFF",
+  "tr": "DÉSACTIVÉ"
+ },
+ {
+  "ctx": "NcmTestForm",
+  "src": "off",
+  "tr": "désactivé"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Bluetooth",
+  "tr": "Bluetooth"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Close ",
+  "tr": "Fermer "
+ },
+ {
+  "ctx": "QObject",
+  "src": "Device Not Supported",
+  "tr": "Appareil non pris en charge"
+ },
+ {
+  "ctx": "QObject",
+  "src": "EQ",
+  "tr": "Égaliseur"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Microphone OP gain",
+  "tr": "Gain OP du micro"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Microphone Pga gain",
+  "tr": "Gain PGA du micro"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Not Installed",
+  "tr": "Non installé"
+ },
+ {
+  "ctx": "QObject",
+  "src": "OEM Parking Sensor Button",
+  "tr": "Bouton des capteurs d'origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "OFF",
+  "tr": "DÉSACTIVÉ"
+ },
+ {
+  "ctx": "QObject",
+  "src": "ON",
+  "tr": "ACTIVÉ"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Radar",
+  "tr": "Capteurs"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Reverse Line Detection",
+  "tr": "Détection des lignes de recul"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Settings",
+  "tr": "Réglages"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Use Car's BT Phone Channel",
+  "tr": "Utiliser le canal téléphone Bluetooth de la voiture"
+ },
+ {
+  "ctx": "QObject",
+  "src": "WiFi",
+  "tr": "Wi-Fi"
+ },
+ {
+  "ctx": "QObject",
+  "src": "disconnect",
+  "tr": "déconnecter"
+ },
+ {
+  "ctx": "QObject",
+  "src": "display",
+  "tr": "affichage"
+ },
+ {
+  "ctx": "QObject",
+  "src": "off",
+  "tr": "désactivé"
+ },
+ {
+  "ctx": "QObject",
+  "src": "on",
+  "tr": "activé"
+ },
+ {
+  "ctx": "SetupBtForm",
+  "src": "Bluetooth",
+  "tr": "Bluetooth"
+ },
+ {
+  "ctx": "SetupUsbForm",
+  "src": "Disconnect",
+  "tr": "Déconnecter"
+ },
+ {
+  "ctx": "TouchCalibrationForm",
+  "src": "return",
+  "tr": "retour"
+ },
+ {
+  "ctx": "WebLinkAppleForm",
+  "src": "WIFI",
+  "tr": "Wi-Fi"
+ },
+ {
+  "ctx": "WebLinkExitDialogForm",
+  "src": "Cancel",
+  "tr": "Annuler"
+ },
+ {
+  "ctx": "WebLinkNormalForm",
+  "src": "Wireless Connection",
+  "tr": "Connexion sans fil"
+ },
+ {
+  "ctx": "WebLinkWirelessForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "benzSclassKey",
+  "src": "radar",
+  "tr": "capteurs"
+ },
+ {
+  "ctx": "ecAboutForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "ecConnectForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "ecConnectingForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "ecDeclarationForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "ecDownloadNotifyForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "ecFailedForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "ecQrCodeUrlForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "ecUnactivatedForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "ecWifiHelpForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "manufacturerForm",
+  "src": "Return",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "QObject",
+  "src": "(For OEM Camera)",
+  "tr": "(caméra d'origine)"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Aircondition Popup Window",
+  "tr": "Fenêtre climatisation"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Bluetooth Transmitter upgrade",
+  "tr": "Mise à jour de l'émetteur Bluetooth"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Camera Settings",
+  "tr": "Réglages caméra"
+ },
+ {
+  "ctx": "QObject",
+  "src": "CarPlay/Android Auto Display",
+  "tr": "Affichage CarPlay/Android Auto"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Celsius",
+  "tr": "Celsius"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Enter OEM Screen After Boot-up",
+  "tr": "Écran d'origine au démarrage"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Estimate error,try again:",
+  "tr": "Erreur de mesure, réessayez :"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Fahrenheit",
+  "tr": "Fahrenheit"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Force OEM System Full Screen",
+  "tr": "Forcer l'écran d'origine en plein écran"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Handling TEL/MEDIA/MAP/OPTION in Linux",
+  "tr": "Gérer TEL/MEDIA/MAP/OPTION sous Linux"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Temperature Units",
+  "tr": "Unités de température"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Upgrade done, please reboot!",
+  "tr": "Mise à jour terminée, redémarrez !"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "Found BT Transmitter upgrade file, Want to upgrade now?",
+  "tr": "Mise à jour de l'émetteur Bluetooth trouvée. L'installer maintenant ?"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "Not found BT Transmitter upgrade file!",
+  "tr": "Fichier de mise à jour de l'émetteur Bluetooth introuvable !"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "Car",
+  "tr": "Voiture"
+ },
+ {
+  "ctx": "ComBar",
+  "src": "Link",
+  "tr": "Liaison"
+ },
+ {
+  "ctx": "QObject",
+  "src": "F-Cam",
+  "tr": "Caméra avant"
+ },
+ {
+  "ctx": "QObject",
+  "src": "OEM",
+  "tr": "Origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Pausing Audio When Switching OEM",
+  "tr": "Pause audio en passant sur l'écran d'origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Please wait a moment",
+  "tr": "Patientez un instant"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Try Android Auto",
+  "tr": "Essayer Android Auto"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Try CarPlay",
+  "tr": "Essayer CarPlay"
+ },
+ {
+  "ctx": "AecDelayForm",
+  "src": "AEC Delay",
+  "tr": "Annulation d'écho (appels)"
+ },
+ {
+  "ctx": "AecDelayForm",
+  "src": "start",
+  "tr": "démarrer"
+ },
+ {
+  "ctx": "AirPlayAudioForm",
+  "src": "Unknown",
+  "tr": "Inconnu"
+ },
+ {
+  "ctx": "AndroidAutoWidget",
+  "src": "Android Auto cannot connect right now.\n                                    When it is safe to do so,\n                                    Please check your Android Phone.",
+  "tr": "Android Auto ne peut pas se connecter pour l'instant.\n                                    Quand vous pourrez le faire en sécurité,\n                                    vérifiez votre téléphone Android."
+ },
+ {
+  "ctx": "AudioPlayForm",
+  "src": "1 of 18",
+  "tr": "1 sur 18"
+ },
+ {
+  "ctx": "AutoLinkWidget",
+  "src": " Waiting AutoLink device wake up...\n ",
+  "tr": " Attente du réveil de l'appareil AutoLink…\n "
+ },
+ {
+  "ctx": "AutoLinkWidget",
+  "src": "AutoLink connecting right now.\n \t\t\t                               When it is safe to do so,\n \t\t\t                               Please check your Android Phone and authorise.",
+  "tr": "Connexion AutoLink en cours.\n \t\t\t                               Quand vous pourrez le faire en sécurité,\n \t\t\t                               vérifiez votre téléphone Android et autorisez."
+ },
+ {
+  "ctx": "AutoLinkWidget",
+  "src": "AutoLink connecting right now.\n                                    When it is safe to do so,\n                                    Please check your Android Phone and authorise.",
+  "tr": "Connexion AutoLink en cours.\n                                    Quand vous pourrez le faire en sécurité,\n                                    vérifiez votre téléphone Android et autorisez."
+ },
+ {
+  "ctx": "AutoLinkWidget",
+  "src": "Connecting timeout! For further action,please try: \n                                             1. switch USB connection mode on Android Phone.\n                                           2. if  still not work, reconnect Android phone.",
+  "tr": "Délai de connexion dépassé. Essayez :\n                                             1. Changez le mode de connexion USB du téléphone Android.\n                                           2. Si cela ne marche toujours pas, reconnectez le téléphone."
+ },
+ {
+  "ctx": "AutoLinkWidget",
+  "src": "This Phone Touch Unavailable",
+  "tr": "Commande tactile du téléphone indisponible"
+ },
+ {
+  "ctx": "AuxinControlForm",
+  "src": "AIN 0",
+  "tr": "Entrée AIN 0"
+ },
+ {
+  "ctx": "AuxinControlForm",
+  "src": "AIN 1",
+  "tr": "Entrée AIN 1"
+ },
+ {
+  "ctx": "AuxinControlForm",
+  "src": "AIN 2",
+  "tr": "Entrée AIN 2"
+ },
+ {
+  "ctx": "AuxinControlForm",
+  "src": "AIN 3",
+  "tr": "Entrée AIN 3"
+ },
+ {
+  "ctx": "BaseControl",
+  "src": "It have a call.Accept or reject?",
+  "tr": "Appel entrant. Répondre ou refuser ?"
+ },
+ {
+  "ctx": "BtSendControl",
+  "src": "Searching......",
+  "tr": "Recherche…"
+ },
+ {
+  "ctx": "ComDialogForm",
+  "src": "No Message",
+  "tr": "Aucun message"
+ },
+ {
+  "ctx": "ComMessageForm",
+  "src": "Message",
+  "tr": "Message"
+ },
+ {
+  "ctx": "ComToastForm",
+  "src": "No Message",
+  "tr": "Aucun message"
+ },
+ {
+  "ctx": "DiscWidget",
+  "src": "Angle",
+  "tr": "Angle"
+ },
+ {
+  "ctx": "DiscWidget",
+  "src": "Eject",
+  "tr": "Éjecter"
+ },
+ {
+  "ctx": "DiscWidget",
+  "src": "No Angle",
+  "tr": "Aucun angle"
+ },
+ {
+  "ctx": "DiscWidget",
+  "src": "No Audio",
+  "tr": "Pas d'audio"
+ },
+ {
+  "ctx": "DiscWidget",
+  "src": "No Subtitle",
+  "tr": "Aucun sous-titre"
+ },
+ {
+  "ctx": "DiscWidget",
+  "src": "Subtitle",
+  "tr": "Sous-titres"
+ },
+ {
+  "ctx": "DiscWidget",
+  "src": "Subtitle OFF",
+  "tr": "Sous-titres désactivés"
+ },
+ {
+  "ctx": "FilePhotoPlay",
+  "src": "Normal",
+  "tr": "Normal"
+ },
+ {
+  "ctx": "FileVideoMenu",
+  "src": "Normal",
+  "tr": "Normal"
+ },
+ {
+  "ctx": "GotoPlayForm",
+  "src": "Ok",
+  "tr": "OK"
+ },
+ {
+  "ctx": "IOSMirrorWidget",
+  "src": " Waiting iOS device wake up...\n ",
+  "tr": " Attente du réveil de l'iPhone…\n "
+ },
+ {
+  "ctx": "IOSMirrorWidget",
+  "src": "Connecting timeout! For further action,please try: \n \t\t\t\t\t\t\t\t\t\t   1. Unlock your iOS device.\n\t\t\t\t\t\t\t\t\t\t   2. Reconnect and notice the screen of the device.\n\t\t\t\t\t\t\t\t\t\t   3. If any dialog show,please seletect trust it.",
+  "tr": "Délai de connexion dépassé. Essayez :\n \t\t\t\t\t\t\t\t\t\t   1. Déverrouillez l'iPhone.\n\t\t\t\t\t\t\t\t\t\t   2. Reconnectez-le et regardez son écran.\n\t\t\t\t\t\t\t\t\t\t   3. Si une fenêtre s'affiche, choisissez « Se fier »."
+ },
+ {
+  "ctx": "IOSMirrorWidget",
+  "src": "IOSMirror connecting right now.\n \t\t\t\t\t\t\t\t\t\t   When it is safe to do so,\n \t\t\t\t\t\t\t\t\t\t   Please check your iOS device and authorise.",
+  "tr": "Recopie iOS en cours de connexion.\n \t\t\t\t\t\t\t\t\t\t   Quand vous pourrez le faire en sécurité,\n \t\t\t\t\t\t\t\t\t\t   vérifiez l'iPhone et autorisez."
+ },
+ {
+  "ctx": "IOSMirrorWidget",
+  "src": "IOSMirror connecting right now.\n                                    When it is safe to do so,\n \t\t\t\t\t\t\t\t   Please check your iOS device and authorise.",
+  "tr": "Recopie iOS en cours de connexion.\n                                    Quand vous pourrez le faire en sécurité,\n \t\t\t\t\t\t\t\t   vérifiez l'iPhone et autorisez."
+ },
+ {
+  "ctx": "IOSMirrorWidget",
+  "src": "The Video of this iOS device not be supported!\n ",
+  "tr": "La vidéo de cet appareil iOS n'est pas prise en charge !\n "
+ },
+ {
+  "ctx": "IpodFrom",
+  "src": "Artist",
+  "tr": "Artiste"
+ },
+ {
+  "ctx": "IpodFrom",
+  "src": "Playlist",
+  "tr": "Liste de lecture"
+ },
+ {
+  "ctx": "IpodFrom",
+  "src": "Radio",
+  "tr": "Radio"
+ },
+ {
+  "ctx": "IpodFrom",
+  "src": "Title",
+  "tr": "Titre"
+ },
+ {
+  "ctx": "IpodFrom",
+  "src": "Track",
+  "tr": "Piste"
+ },
+ {
+  "ctx": "MediaVideoPlay",
+  "src": "No Audio channel",
+  "tr": "Aucun canal audio"
+ },
+ {
+  "ctx": "MediaVideoPlay",
+  "src": "No Subtitle",
+  "tr": "Aucun sous-titre"
+ },
+ {
+  "ctx": "MediaVideoPlay",
+  "src": "Subtitle",
+  "tr": "Sous-titres"
+ },
+ {
+  "ctx": "MediaVideoPlay",
+  "src": "Subtitle OFF",
+  "tr": "Sous-titres désactivés"
+ },
+ {
+  "ctx": "MediaViewUI",
+  "src": "No Support Files!",
+  "tr": "Aucun fichier compatible !"
+ },
+ {
+  "ctx": "MicrophoneTestForm",
+  "src": "Microphone Test",
+  "tr": "Test du micro"
+ },
+ {
+  "ctx": "MicrophoneTestForm",
+  "src": "Start",
+  "tr": "Démarrer"
+ },
+ {
+  "ctx": "NcmTestForm",
+  "src": "Stop",
+  "tr": "Arrêter"
+ },
+ {
+  "ctx": "PassWordForm",
+  "src": "Input password",
+  "tr": "Saisissez le mot de passe"
+ },
+ {
+  "ctx": "QObject",
+  "src": "\nFor Wired Connection\n\nPlease use hight-quality data cable to ensure the stability and efficiency of data transmission.",
+  "tr": "\nConnexion filaire\n\nUtilisez un câble de données de bonne qualité pour une liaison stable et rapide."
+ },
+ {
+  "ctx": "QObject",
+  "src": "\nFor Wired Connection\n\nPlease use hight-quality data cable to ensure the stability and efficiency ofdata transmission.",
+  "tr": "\nConnexion filaire\n\nUtilisez un câble de données de bonne qualité pour une liaison stable et rapide."
+ },
+ {
+  "ctx": "QObject",
+  "src": "\nFor Wireless Connection\n\nPlease use your Android Phone to pair the device Bluetooth.And follow the instructions on your Android Phone to connect.",
+  "tr": "\nConnexion sans fil\n\nAppairez votre téléphone Android avec le Bluetooth de l'écran, puis suivez les instructions sur le téléphone."
+ },
+ {
+  "ctx": "QObject",
+  "src": "\nFor Wireless Connection\n\nPlease use your iPhone to connect the device Wifi.",
+  "tr": "\nConnexion sans fil\n\nConnectez votre iPhone au Wi-Fi de l'écran."
+ },
+ {
+  "ctx": "QObject",
+  "src": "\nFor Wireless Connection\n\nPlease use your iPhone to pair the device Bluetooth. And follow the instructions on your iPhone to connect.",
+  "tr": "\nConnexion sans fil\n\nAppairez votre iPhone avec le Bluetooth de l'écran, puis suivez les instructions sur l'iPhone."
+ },
+ {
+  "ctx": "QObject",
+  "src": "  FL  ",
+  "tr": "  AVG  "
+ },
+ {
+  "ctx": "QObject",
+  "src": "  FR  ",
+  "tr": "  AVD  "
+ },
+ {
+  "ctx": "QObject",
+  "src": "  RL  ",
+  "tr": "  ARG  "
+ },
+ {
+  "ctx": "QObject",
+  "src": "  RR  ",
+  "tr": "  ARD  "
+ },
+ {
+  "ctx": "QObject",
+  "src": " of ",
+  "tr": " sur "
+ },
+ {
+  "ctx": "QObject",
+  "src": "(Restart engine required)",
+  "tr": "(redémarrage du moteur nécessaire)"
+ },
+ {
+  "ctx": "QObject",
+  "src": "10 seconds",
+  "tr": "10 secondes"
+ },
+ {
+  "ctx": "QObject",
+  "src": "15 seconds",
+  "tr": "15 secondes"
+ },
+ {
+  "ctx": "QObject",
+  "src": "30 seconds",
+  "tr": "30 secondes"
+ },
+ {
+  "ctx": "QObject",
+  "src": "360 Panoramic",
+  "tr": "Vue panoramique 360°"
+ },
+ {
+  "ctx": "QObject",
+  "src": "5 seconds",
+  "tr": "5 secondes"
+ },
+ {
+  "ctx": "QObject",
+  "src": "ACC Detection",
+  "tr": "Détection du contact (ACC)"
+ },
+ {
+  "ctx": "QObject",
+  "src": "AEC Quality",
+  "tr": "Qualité de l'annulation d'écho"
+ },
+ {
+  "ctx": "QObject",
+  "src": "AUX Activating. Please wait a moment.",
+  "tr": "Activation de l'AUX en cours, patientez."
+ },
+ {
+  "ctx": "QObject",
+  "src": "AUX Activation Fails.",
+  "tr": "Échec de l'activation de l'AUX."
+ },
+ {
+  "ctx": "QObject",
+  "src": "AUX Activation successful.",
+  "tr": "AUX activée."
+ },
+ {
+  "ctx": "QObject",
+  "src": "AV in",
+  "tr": "Entrée AV"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Aftermarket Camera | Original Camera",
+  "tr": "Caméra de seconde monte | Caméra d'origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Alpine Head Unit",
+  "tr": "Autoradio Alpine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Audio Language",
+  "tr": "Langue audio"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Audio format not supported",
+  "tr": "Format audio non pris en charge"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Audio trick not supported",
+  "tr": "Avance rapide audio non prise en charge"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Auto Switch to CarPlay",
+  "tr": "Basculer automatiquement sur CarPlay"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Back Earphone",
+  "tr": "Écouteurs arrière"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Bluetooth quick connect",
+  "tr": "Connexion Bluetooth rapide"
+ },
+ {
+  "ctx": "QObject",
+  "src": "BtSettings",
+  "tr": "Réglages Bluetooth"
+ },
+ {
+  "ctx": "QObject",
+  "src": "CVBS",
+  "tr": "Sortie vidéo"
+ },
+ {
+  "ctx": "QObject",
+  "src": "CVBS Out Type",
+  "tr": "Type de sortie vidéo"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Camera",
+  "tr": "Caméra"
+ },
+ {
+  "ctx": "QObject",
+  "src": "CanBeFindAs",
+  "tr": "Visible sous le nom"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Car Display",
+  "tr": "Affichage voiture"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Car Door Swap Left and Right",
+  "tr": "Inverser portes gauche et droite"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Car Model",
+  "tr": "Modèle de voiture"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Car USB Port",
+  "tr": "Port USB de la voiture"
+ },
+ {
+  "ctx": "QObject",
+  "src": "CarPlay Audio Auto Switch",
+  "tr": "Bascule audio auto CarPlay"
+ },
+ {
+  "ctx": "QObject",
+  "src": "CarPlay Home Icon",
+  "tr": "Icône CarPlay sur l'accueil"
+ },
+ {
+  "ctx": "QObject",
+  "src": "CarPlay Module",
+  "tr": "Module CarPlay"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Card",
+  "tr": "Carte"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Chinese",
+  "tr": "Chinois"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Connecting with Bluetooth",
+  "tr": "Connexion en Bluetooth"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Connecting with WiFi",
+  "tr": "Connexion en Wi-Fi"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Constant",
+  "tr": "Constant"
+ },
+ {
+  "ctx": "QObject",
+  "src": "CurConnectDevice:",
+  "tr": "Appareil connecté :"
+ },
+ {
+  "ctx": "QObject",
+  "src": "CurrentConnect",
+  "tr": "Connexion actuelle"
+ },
+ {
+  "ctx": "QObject",
+  "src": "DVD Password",
+  "tr": "Mot de passe DVD"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Dashboard",
+  "tr": "Tableau de bord"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Delay",
+  "tr": "Délai"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Desktop",
+  "tr": "Bureau"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Device",
+  "tr": "Appareil"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Dimmer",
+  "tr": "Variateur"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Dimmer Level",
+  "tr": "Niveau du variateur"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Disc",
+  "tr": "Disque"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Do you want delete this device?",
+  "tr": "Supprimer cet appareil ?"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Do you want to reboot?",
+  "tr": "Redémarrer ?"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Do you want to turn on",
+  "tr": "Activer"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Documenting the travelling life",
+  "tr": "Le carnet de route de vos voyages"
+ },
+ {
+  "ctx": "QObject",
+  "src": "EVO Type (For EVO Only)",
+  "tr": "Type EVO (EVO uniquement)"
+ },
+ {
+  "ctx": "QObject",
+  "src": "English",
+  "tr": "Anglais"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Enhanced",
+  "tr": "Renforcé"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Factory",
+  "tr": "Usine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Filter",
+  "tr": "Filtre"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Follow Display",
+  "tr": "Suivre l'affichage"
+ },
+ {
+  "ctx": "QObject",
+  "src": "GPL Version",
+  "tr": "Version GPL"
+ },
+ {
+  "ctx": "QObject",
+  "src": "GPS in CarPlay",
+  "tr": "GPS dans CarPlay"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Harman Head Unit",
+  "tr": "Autoradio Harman"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Ignore Steering Wheel Voice Button",
+  "tr": "Ignorer le bouton vocal du volant"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Ipod",
+  "tr": "iPod"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Italiano",
+  "tr": "Italien"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Left/Right Button Use As Prev/Next Song",
+  "tr": "Boutons gauche/droite : morceau précédent/suivant"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Low tire pressure:",
+  "tr": "Pression des pneus basse :"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Media\nVolume",
+  "tr": "Volume\nmédia"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Menu Language",
+  "tr": "Langue des menus"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Micro Phone Volume",
+  "tr": "Volume du micro"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Microphone Test",
+  "tr": "Test du micro"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Model ",
+  "tr": "Modèle "
+ },
+ {
+  "ctx": "QObject",
+  "src": "Music",
+  "tr": "Musique"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Music in CarPlay",
+  "tr": "Musique dans CarPlay"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Music/photos/videos",
+  "tr": "Musique, photos, vidéos"
+ },
+ {
+  "ctx": "QObject",
+  "src": "NO Source",
+  "tr": "AUCUNE SOURCE"
+ },
+ {
+  "ctx": "QObject",
+  "src": "No Audio",
+  "tr": "Pas d'audio"
+ },
+ {
+  "ctx": "QObject",
+  "src": "No Disc",
+  "tr": "Aucun disque"
+ },
+ {
+  "ctx": "QObject",
+  "src": "No Video",
+  "tr": "Pas de vidéo"
+ },
+ {
+  "ctx": "QObject",
+  "src": "None",
+  "tr": "Aucun"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Normal",
+  "tr": "Normal"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Note: Please install AutoLink or Vi-Link application from Google PlayStore on your phone. and choose AutoLink/Vi-Link from Setup - Smart phone - before using AutoLink/Vi-Link",
+  "tr": "Remarque : installez AutoLink ou Vi-Link depuis le Google Play Store sur votre téléphone, puis choisissez AutoLink/Vi-Link dans Réglages > Smartphone avant de l'utiliser."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Number 1",
+  "tr": "Numéro 1"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Number 2",
+  "tr": "Numéro 2"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Number 3",
+  "tr": "Numéro 3"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Number 4",
+  "tr": "Numéro 4"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Number 5",
+  "tr": "Numéro 5"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Number 6",
+  "tr": "Numéro 6"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Number 7",
+  "tr": "Numéro 7"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Number 8",
+  "tr": "Numéro 8"
+ },
+ {
+  "ctx": "QObject",
+  "src": "OPTION / C / CLR Key Open Front Camera",
+  "tr": "Touche OPTION / C / CLR : caméra avant"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Offset Bottom",
+  "tr": "Décalage bas"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Offset Left",
+  "tr": "Décalage gauche"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Offset Right",
+  "tr": "Décalage droite"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Offset Top",
+  "tr": "Décalage haut"
+ },
+ {
+  "ctx": "QObject",
+  "src": "On a call.",
+  "tr": "Appel en cours."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Only for S-Class Dashboard Brightness Type",
+  "tr": "Classe S uniquement : type de luminosité du tableau de bord"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Only for S-Class NTG3.0 800X480",
+  "tr": "Classe S NTG3.0 800×480 uniquement"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Only for S-Class NTG3.0 800X480 (2)",
+  "tr": "Classe S NTG3.0 800×480 uniquement (2)"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Only for S-Class NTG3.5 800X480",
+  "tr": "Classe S NTG3.5 800×480 uniquement"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Original Car",
+  "tr": "Voiture d'origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Parental Control",
+  "tr": "Contrôle parental"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Phone\nVolume",
+  "tr": "Volume\ntéléphone"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Phone in CarPlay",
+  "tr": "Téléphone dans CarPlay"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Please check disc",
+  "tr": "Vérifiez le disque"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Rear Camera | 360 Panoramic",
+  "tr": "Caméra arrière | Vue 360°"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Return to original car menu",
+  "tr": "Revenir au menu d'origine"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Ringtone\nVolume",
+  "tr": "Volume\nsonnerie"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Screen Test",
+  "tr": "Test de l'écran"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Searching",
+  "tr": "Recherche"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Single-Zone Climate Control",
+  "tr": "Climatisation mono-zone"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Source Unavailable",
+  "tr": "Source indisponible"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Step 1: Please choose \"AutoLink/Vi-Link\" from \"Setting - Smart Phone List\".",
+  "tr": "Étape 1 : choisissez « AutoLink/Vi-Link » dans Réglages > Liste des smartphones."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Subtitle Language",
+  "tr": "Langue des sous-titres"
+ },
+ {
+  "ctx": "QObject",
+  "src": "System Detection",
+  "tr": "Détection du système"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Text",
+  "tr": "Texte"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Thai",
+  "tr": "Thaï"
+ },
+ {
+  "ctx": "QObject",
+  "src": "The current Bluetooth pairing has exceeded the maximum number.Remove oldest device pairing history.",
+  "tr": "Nombre maximal d'appairages Bluetooth atteint. L'appareil le plus ancien a été supprimé."
+ },
+ {
+  "ctx": "QObject",
+  "src": "This format is not supported",
+  "tr": "Ce format n'est pas pris en charge"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Time",
+  "tr": "Date et heure"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Touch Calibration",
+  "tr": "Étalonnage du tactile"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Trick not supported",
+  "tr": "Avance rapide non prise en charge"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Type A",
+  "tr": "Type A"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Type B",
+  "tr": "Type B"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Unauthorized product",
+  "tr": "Produit non autorisé"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Unknown",
+  "tr": "Inconnu"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Unlock",
+  "tr": "Déverrouiller"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Up/Down Button Use As Prev/Next Song",
+  "tr": "Boutons haut/bas : morceau précédent/suivant"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Usb Eye Test",
+  "tr": "Test du diagramme de l'œil USB"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Video format not supported",
+  "tr": "Format vidéo non pris en charge"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Video other error",
+  "tr": "Erreur vidéo"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Video other warning",
+  "tr": "Avertissement vidéo"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Voice\nVolume",
+  "tr": "Volume\nvoix"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Wait 30s to enter auto update firmware",
+  "tr": "Mise à jour automatique dans 30 s"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Wifi Channel",
+  "tr": "Canal Wi-Fi"
+ },
+ {
+  "ctx": "QObject",
+  "src": "bluetooth A2dp is disconnected, please check device to connect",
+  "tr": "Bluetooth audio (A2DP) déconnecté, vérifiez l'appareil"
+ },
+ {
+  "ctx": "QObject",
+  "src": "connecting",
+  "tr": "connexion…"
+ },
+ {
+  "ctx": "QObject",
+  "src": "disconnecting",
+  "tr": "déconnexion…"
+ },
+ {
+  "ctx": "QObject",
+  "src": "incoming...",
+  "tr": "appel entrant…"
+ },
+ {
+  "ctx": "QObject",
+  "src": "outgoing...",
+  "tr": "appel sortant…"
+ },
+ {
+  "ctx": "QObject",
+  "src": "unknow",
+  "tr": "inconnu"
+ },
+ {
+  "ctx": "RearFilterForm",
+  "src": "Frequency",
+  "tr": "Fréquence"
+ },
+ {
+  "ctx": "RearFilterForm",
+  "src": "High Pass",
+  "tr": "Passe-haut"
+ },
+ {
+  "ctx": "RearFilterForm",
+  "src": "Level",
+  "tr": "Niveau"
+ },
+ {
+  "ctx": "RearFilterForm",
+  "src": "Method",
+  "tr": "Méthode"
+ },
+ {
+  "ctx": "RearFilterForm",
+  "src": "Phase",
+  "tr": "Phase"
+ },
+ {
+  "ctx": "RearFilterForm",
+  "src": "Slope",
+  "tr": "Pente"
+ },
+ {
+  "ctx": "RearFilterForm",
+  "src": "Type",
+  "tr": "Type"
+ },
+ {
+  "ctx": "ScreenMeterForm",
+  "src": "Trip",
+  "tr": "Trajet"
+ },
+ {
+  "ctx": "ScreenMeterForm",
+  "src": "out Temp:",
+  "tr": "Temp. ext. :"
+ },
+ {
+  "ctx": "SetupBtForm",
+  "src": "BtDiscoverable",
+  "tr": "Visible en Bluetooth"
+ },
+ {
+  "ctx": "SetupBtForm",
+  "src": "BtSetup",
+  "tr": "Bluetooth"
+ },
+ {
+  "ctx": "SetupBtForm",
+  "src": "CanBeFindAs ",
+  "tr": "Visible sous le nom "
+ },
+ {
+  "ctx": "SetupBtForm",
+  "src": "CurrentConnect",
+  "tr": "Connexion actuelle"
+ },
+ {
+  "ctx": "SetupBtForm",
+  "src": "DiscoverList",
+  "tr": "Appareils trouvés"
+ },
+ {
+  "ctx": "SetupBtForm",
+  "src": "PairedList",
+  "tr": "Appareils appairés"
+ },
+ {
+  "ctx": "SetupBtPairedForm",
+  "src": "Paired",
+  "tr": "Appairé"
+ },
+ {
+  "ctx": "SetupBtPairedForm",
+  "src": "PairedList",
+  "tr": "Appareils appairés"
+ },
+ {
+  "ctx": "SetupBtSearchForm",
+  "src": "BtSearch",
+  "tr": "Recherche Bluetooth"
+ },
+ {
+  "ctx": "SetupBtSearchForm",
+  "src": "Searching",
+  "tr": "Recherche"
+ },
+ {
+  "ctx": "SetupDevicesModel",
+  "src": "None",
+  "tr": "Aucun"
+ },
+ {
+  "ctx": "SetupEqForm",
+  "src": "Balance",
+  "tr": "Balance"
+ },
+ {
+  "ctx": "SetupEqForm",
+  "src": "Driver",
+  "tr": "Conducteur"
+ },
+ {
+  "ctx": "SetupEqForm",
+  "src": "Fade",
+  "tr": "Fader"
+ },
+ {
+  "ctx": "SetupMicrophoneTest",
+  "src": "Start",
+  "tr": "Démarrer"
+ },
+ {
+  "ctx": "SetupMicrophoneTest",
+  "src": "Stop",
+  "tr": "Arrêter"
+ },
+ {
+  "ctx": "SetupParkline",
+  "src": "Ok",
+  "tr": "OK"
+ },
+ {
+  "ctx": "SetupPassWord",
+  "src": "input password",
+  "tr": "saisissez le mot de passe"
+ },
+ {
+  "ctx": "SetupPassWord",
+  "src": "new password 1",
+  "tr": "nouveau mot de passe"
+ },
+ {
+  "ctx": "SetupPassWord",
+  "src": "new password 2",
+  "tr": "confirmer le mot de passe"
+ },
+ {
+  "ctx": "SetupPassWord",
+  "src": "old password",
+  "tr": "ancien mot de passe"
+ },
+ {
+  "ctx": "SetupRearFilter",
+  "src": "Front Filter",
+  "tr": "Filtre avant"
+ },
+ {
+  "ctx": "SetupRearFilter",
+  "src": "High Pass",
+  "tr": "Passe-haut"
+ },
+ {
+  "ctx": "SetupRearFilter",
+  "src": "Low Pass",
+  "tr": "Passe-bas"
+ },
+ {
+  "ctx": "SetupRearFilter",
+  "src": "Rear Filter",
+  "tr": "Filtre arrière"
+ },
+ {
+  "ctx": "SetupRearFilter",
+  "src": "Through",
+  "tr": "Direct"
+ },
+ {
+  "ctx": "SetupUsbForm",
+  "src": "None",
+  "tr": "Aucun"
+ },
+ {
+  "ctx": "SetupUsbForm",
+  "src": "Retrun",
+  "tr": "Retour"
+ },
+ {
+  "ctx": "SmartPhoneListView",
+  "src": "Do you want to turn off the following item(s)\nto turn on this ?\n",
+  "tr": "Désactiver les éléments suivants\npour activer celui-ci ?\n"
+ },
+ {
+  "ctx": "SpeakerTestForm",
+  "src": "Center",
+  "tr": "Centre"
+ },
+ {
+  "ctx": "SpeakerTestForm",
+  "src": "Front L",
+  "tr": "Avant G"
+ },
+ {
+  "ctx": "SpeakerTestForm",
+  "src": "Front R",
+  "tr": "Avant D"
+ },
+ {
+  "ctx": "SpeakerTestForm",
+  "src": "Rear L",
+  "tr": "Arrière G"
+ },
+ {
+  "ctx": "SpeakerTestForm",
+  "src": "Rear R",
+  "tr": "Arrière D"
+ },
+ {
+  "ctx": "TimeCorrectionForm",
+  "src": "Center",
+  "tr": "Centre"
+ },
+ {
+  "ctx": "TimeCorrectionForm",
+  "src": "Front L",
+  "tr": "Avant G"
+ },
+ {
+  "ctx": "TimeCorrectionForm",
+  "src": "Front R",
+  "tr": "Avant D"
+ },
+ {
+  "ctx": "TimeCorrectionForm",
+  "src": "Rear L",
+  "tr": "Arrière G"
+ },
+ {
+  "ctx": "TimeCorrectionForm",
+  "src": "Rear R",
+  "tr": "Arrière D"
+ },
+ {
+  "ctx": "TimeCorrectionForm",
+  "src": "Time Correction",
+  "tr": "Correction de l'heure"
+ },
+ {
+  "ctx": "TouchCalibration",
+  "src": "Calibration failed!!! ",
+  "tr": "Échec de l'étalonnage !"
+ },
+ {
+  "ctx": "TouchCalibration",
+  "src": "Calibration on going...",
+  "tr": "Étalonnage en cours…"
+ },
+ {
+  "ctx": "TouchCalibration",
+  "src": "Calibration successfully ",
+  "tr": "Étalonnage réussi"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "NewCUSTVer:",
+  "tr": "Version client :"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "NewSDKVer:",
+  "tr": "Version SDK :"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "No GEMINI_PACK.BIN here!",
+  "tr": "GEMINI_PACK.BIN introuvable !"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "User Update via SD0?\n",
+  "tr": "Mettre à jour depuis SD0 ?\n"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "User Update via SD1?\n",
+  "tr": "Mettre à jour depuis SD1 ?\n"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "User Update via USB0?\n",
+  "tr": "Mettre à jour depuis USB0 ?\n"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "User Update via USB1?\n",
+  "tr": "Mettre à jour depuis USB1 ?\n"
+ },
+ {
+  "ctx": "UserUpdateDialog",
+  "src": "Verifing...",
+  "tr": "Vérification…"
+ },
+ {
+  "ctx": "VideoControl",
+  "src": "Root",
+  "tr": "Racine"
+ },
+ {
+  "ctx": "VideoControl",
+  "src": "menu",
+  "tr": "menu"
+ },
+ {
+  "ctx": "WebLinkWirelessForm",
+  "src": "Search",
+  "tr": "Rechercher"
+ },
+ {
+  "ctx": "btSendViewForm",
+  "src": "Connected Device:",
+  "tr": "Appareil connecté :"
+ },
+ {
+  "ctx": "changeUiViewForm",
+  "src": "Changing ui style now, please wait...",
+  "tr": "Changement de style en cours, patientez…"
+ },
+ {
+  "ctx": "switchForm",
+  "src": "Contacts",
+  "tr": "Contacts"
+ },
+ {
+  "ctx": "switchForm",
+  "src": "History",
+  "tr": "Historique"
+ },
+ {
+  "ctx": "switchForm",
+  "src": "Keyboard",
+  "tr": "Clavier"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Change",
+  "tr": "Changer"
+ },
+ {
+  "ctx": "btSendViewForm",
+  "src": "BT-Transmitter",
+  "tr": "Émetteur Bluetooth"
+ },
+ {
+  "ctx": "QObject",
+  "src": "\nPlease use your mobile browser to scan the QR code, download and install the app, and follow the steps on the app",
+  "tr": "\nScannez le QR code avec le navigateur du téléphone, installez l'application et suivez ses étapes."
+ },
+ {
+  "ctx": "benzSclassKey",
+  "src": "Radar",
+  "tr": "Capteurs"
+ },
+ {
+  "ctx": "QObject",
+  "src": "  1. Touch the gear setup icon > go to Smart Phone > Smart Phone List and select AirPlay.",
+  "tr": "  1. Touchez l'icône Réglages > Smartphone > Liste des smartphones et choisissez AirPlay."
+ },
+ {
+  "ctx": "QObject",
+  "src": "  1. Touch the gear setup icon > go to Smart Phone > Smart Phone List and select AutoLink.",
+  "tr": "  1. Touchez l'icône Réglages > Smartphone > Liste des smartphones et choisissez AutoLink."
+ },
+ {
+  "ctx": "QObject",
+  "src": " Maximum currently device exceed ",
+  "tr": " Nombre maximal d'appareils atteint "
+ },
+ {
+  "ctx": "QObject",
+  "src": " Mount USB ",
+  "tr": " Monter l'USB "
+ },
+ {
+  "ctx": "QObject",
+  "src": " Unmount USB ",
+  "tr": " Démonter l'USB "
+ },
+ {
+  "ctx": "QObject",
+  "src": "2.4 Ghz",
+  "tr": "2,4 GHz"
+ },
+ {
+  "ctx": "QObject",
+  "src": "5 Ghz",
+  "tr": "5 GHz"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Device No Respon",
+  "tr": "L'appareil ne répond pas"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Download and install the AutoLink app from the Google Play Store on your Android phone. Touch the gear setup icon > go to Smart Phone > Smart Phone List and select AutoLink.",
+  "tr": "Installez l'application AutoLink depuis le Google Play Store sur votre téléphone Android. Touchez l'icône Réglages > Smartphone > Liste des smartphones et choisissez AutoLink."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Exceeding the Maximum Tier",
+  "tr": "Niveau maximal dépassé"
+ },
+ {
+  "ctx": "QObject",
+  "src": "IDrive",
+  "tr": "iDrive"
+ },
+ {
+  "ctx": "QObject",
+  "src": "IDrive_A(CCC)",
+  "tr": "iDrive_A (CCC)"
+ },
+ {
+  "ctx": "QObject",
+  "src": "IDrive_B(CCC)",
+  "tr": "iDrive_B (CCC)"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Install the AutoLink app from the Google Play Store on your Android phone. Touch the gear setup icon > go to Smart Phone > Smart Phone List and select AutoLink.",
+  "tr": "Installez l'application AutoLink depuis le Google Play Store sur votre téléphone Android. Touchez l'icône Réglages > Smartphone > Liste des smartphones et choisissez AutoLink."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Loundness",
+  "tr": "Loudness"
+ },
+ {
+  "ctx": "QObject",
+  "src": "MFI Mode",
+  "tr": "Mode MFi"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Make sure your phone is running Android OS 11 or newer software. Touch the gear setup icon > go to Smart Phone > Smart Phone List and select Android Auto as your connection method.",
+  "tr": "Le téléphone doit être sous Android 11 ou plus récent. Touchez l'icône Réglages > Smartphone > Liste des smartphones et choisissez Android Auto comme mode de connexion."
+ },
+ {
+  "ctx": "QObject",
+  "src": "Make sure your phone is running Android OS 11 or newer software. Touch the gear setup icon > go to Smart Phone > Smart Phone List and select Android Auto.",
+  "tr": "Le téléphone doit être sous Android 11 ou plus récent. Touchez l'icône Réglages > Smartphone > Liste des smartphones et choisissez Android Auto."
+ },
+ {
+  "ctx": "QObject",
+  "src": "NCM Test",
+  "tr": "Test NCM"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Normal Mode",
+  "tr": "Mode normal"
+ },
+ {
+  "ctx": "QObject",
+  "src": "RESET USB ALL TO CDP MODE",
+  "tr": "RÉINITIALISER TOUS LES USB EN MODE CDP"
+ },
+ {
+  "ctx": "QObject",
+  "src": "SWITCH ROLE - DEVICE",
+  "tr": "CHANGER DE RÔLE : APPAREIL"
+ },
+ {
+  "ctx": "QObject",
+  "src": "SWITCH ROLE - HOST",
+  "tr": "CHANGER DE RÔLE : HÔTE"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Servo Version",
+  "tr": "Version servo"
+ },
+ {
+  "ctx": "QObject",
+  "src": "Speaker Test",
+  "tr": "Test des haut-parleurs"
+ },
+ {
+  "ctx": "QObject",
+  "src": "TEST Mode",
+  "tr": "Mode TEST"
+ },
+ {
+  "ctx": "QObject",
+  "src": "To begin using CarPlay, touch the gear setup icon > go to Smart Phone > Smart Phone List and select CarPlay as your preferred connection method.",
+  "tr": "Pour utiliser CarPlay, touchez l'icône Réglages > Smartphone > Liste des smartphones et choisissez CarPlay comme mode de connexion."
+ },
+ {
+  "ctx": "QObject",
+  "src": "To get started, touch the gear setup icon > go to Smart Phone > Smart Phone List and select AirPlay as your connection method.",
+  "tr": "Pour commencer, touchez l'icône Réglages > Smartphone > Liste des smartphones et choisissez AirPlay comme mode de connexion."
+ },
+ {
+  "ctx": "QObject",
+  "src": "USB Power Exceeded",
+  "tr": "Puissance USB dépassée"
+ },
+ {
+  "ctx": "QObject",
+  "src": "USB Test",
+  "tr": "Test USB"
+ },
+ {
+  "ctx": "QObject",
+  "src": "USB-IF Mode",
+  "tr": "Mode USB-IF"
+ },
+ {
+  "ctx": "QObject",
+  "src": "USB0 BC Mode",
+  "tr": "USB0 mode BC"
+ },
+ {
+  "ctx": "QObject",
+  "src": "USB1 BC Mode",
+  "tr": "USB1 mode BC"
+ },
+ {
+  "ctx": "QObject",
+  "src": "change",
+  "tr": "changer"
+ },
+ {
+  "ctx": "SmartPhoneListView",
+  "src": "IOSMirror",
+  "tr": "Recopie iOS"
+ }
+]

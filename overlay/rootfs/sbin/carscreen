@@ -1,0 +1,68 @@
+#!/bin/sh
+# carscreen dev helper — run from the telnet shell.
+#   carscreen overlay              make /application writable (RAM overlay, lost at reboot)
+#   carscreen install <file.so>    copy an activity plugin into /application/lib/activity
+#   carscreen restart              restart the UI (Launcher) with its original environment
+#   carscreen log                  follow the UI output captured by 'restart'
+#   carscreen home <libx1home.so>  install the X1 home on NVM (kept across reboots), then restart
+#   carscreen home off|on          stock home / X1 home at next boot
+#   carscreen logo backup          save the current boot logo to NVM
+#   carscreen logo flash <file>    write a boot logo (needs a backup first)
+set -e
+UP=/tmp/carscreen/up; WK=/tmp/carscreen/wk; ENVF=/tmp/carscreen/launcher.env
+
+overlay() {
+  if grep -q " /application overlay" /proc/mounts; then echo "overlay already active"; return; fi
+  mkdir -p $UP $WK
+  mount -t overlay -o lowerdir=/application,upperdir=$UP,workdir=$WK overlay /application
+  echo "/application is now writable (RAM)"
+}
+
+launcher_pid() { pidof Launcher 2>/dev/null | awk '{print $1}'; }
+
+restart() {
+  mkdir -p /tmp/carscreen
+  pid=$(launcher_pid)
+  if [ -n "$pid" ]; then
+    # save environment, command line and cwd of the running UI, then stop it
+    tr '\0' '\n' < /proc/$pid/environ | grep -v '^$' > $ENVF
+    tr '\0' '\n' < /proc/$pid/cmdline | grep -v '^$' > $ENVF.cmd
+    readlink /proc/$pid/cwd > $ENVF.cwd
+    kill $pid; sleep 1; kill -9 $pid 2>/dev/null || true
+  fi
+  [ -s $ENVF.cmd ] || { echo "no saved Launcher state"; exit 1; }
+  set --
+  while IFS= read -r l; do set -- "$@" "$l"; done < $ENVF
+  while IFS= read -r l; do set -- "$@" "$l"; done < $ENVF.cmd
+  cd "$(cat $ENVF.cwd)"
+  nohup env -i "$@" > /tmp/carscreen/launcher.log 2>&1 &
+  echo "Launcher restarted (log: carscreen log)"
+}
+
+case "$1" in
+  overlay) overlay ;;
+  install) [ -f "$2" ] || { echo "usage: carscreen install file.so"; exit 1; }
+           overlay; cp "$2" /application/lib/activity/; sync; echo "installed $(basename $2)"; restart ;;
+  restart) restart ;;
+  log)     tail -f /tmp/carscreen/launcher.log ;;
+  home)    D=/media/flash/nvm/carscreen; mkdir -p $D
+           case "$2" in
+             off) touch $D/disable; echo "stock home at next boot" ;;
+             on)  rm -f $D/disable $D/bootfail; echo "X1 home at next boot" ;;
+             *)   [ -f "$2" ] || { echo "usage: carscreen home file.so|on|off"; exit 1; }
+                  cp "$2" $D/libx1home.so; rm -f $D/disable $D/bootfail; sync
+                  overlay; mkdir -p /application/lib/activity/default
+                  cp "$2" /application/lib/activity/default/libhomelauncher.so; sync; restart ;;
+           esac ;;
+  logo)    D=/media/flash/nvm/carscreen; mkdir -p $D
+           m=$(grep '"logo"' /proc/mtd | cut -d: -f1); [ -n "$m" ] || { echo "no logo mtd"; exit 1; }
+           case "$2" in
+             backup) dd if=/dev/$m of=$D/logo_backup.bin bs=4096 && sync && ls -l $D/logo_backup.bin ;;
+             flash)  [ -f $D/logo_backup.bin ] || { echo "run 'carscreen logo backup' first"; exit 1; }
+                     [ -f "$3" ] || { echo "usage: carscreen logo flash file.bin"; exit 1; }
+                     /application/bin/changelogo "$3" && sync
+                     n=$(wc -c < "$3"); dd if=/dev/$m bs=$n count=1 2>/dev/null | cmp - "$3" && echo "logo OK" ;;
+             *) echo "usage: carscreen logo backup|flash file" ;;
+           esac ;;
+  *)       sed -n '2,7p' $0 ;;
+esac

@@ -1,0 +1,19 @@
+/build/
+/backup/
+/sdk/qt/
+/sdk/sysroot/
+/sdk/bin/
+/firmware/
+/out/
+__pycache__/
+*.o
+*.moc
+*.moc.tmp
+*.qm.tmp
+# your own car pictures and generated backgrounds
+/assets/baked/
+/assets/home/car_top.png
+# never publish
+/blobs/
+carscreen_backup*/
+*:Zone.Identifier

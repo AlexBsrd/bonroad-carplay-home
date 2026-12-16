@@ -1,0 +1,29 @@
+--- a/src/gui/image/qpixmap.h
++++ b/src/gui/image/qpixmap.h
+@@ -74,11 +74,10 @@
+     ~QPixmap();
+ 
+     QPixmap &operator=(const QPixmap &);
+-#ifdef Q_COMPILER_RVALUE_REFS
+-    inline QPixmap &operator=(QPixmap &&other)
+-    { qSwap(data, other.data); return *this; }
+-#endif
+-    inline void swap(QPixmap &other) { qSwap(data, other.data); }
++    // carscreen: the head unit's vendor Qt adds a member after `data` (see below), so the
++    // stock inline move/swap (which only exchange `data`) are removed: assignments go
++    // through the device's own out-of-line copy operator.
++    inline void swap(QPixmap &other) { QPixmap tmp(other); other = *this; *this = tmp; }
+ 
+     operator QVariant() const;
+ 
+@@ -177,6 +176,10 @@
+ 
+ private:
+     QExplicitlySharedDataPointer<QPlatformPixmap> data;
++    // carscreen: the BONROAD/Sunplus Qt 5.3.2 build has an extra 8-byte member here
++    // (QPixmap is 24 bytes on the device, 16 in stock Qt). Verified by disassembly of
++    // QPixmap::QPixmap(const QPixmap&) (writes +12/+16/+20) and ~QPixmap (destroys +16).
++    void *carscreen_vendor_reserved[2];
+ 
+     bool doImageIO(QImageWriter *io, int quality) const;
+ 

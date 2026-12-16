@@ -1,0 +1,14 @@
+# carnet : date;km;type;note  (types : km, vidange, pneus_neige, pneus_ete, plaquettes_av, plaquettes_ar, liquide_frein, controle_technique, pare_brise, autre)
+2025-11-15;72000;pneus_neige;
+2026-03-20;76500;pneus_ete;
+2026-04-11;77300;controle_technique;
+2026-05-30;79400;plaquettes_av;
+2026-06-20;80000;km;
+2026-07-18;81000;km;
+2026-08-08;82000;km;
+2026-09-05;83000;km;
+2026-09-12;83200;vidange;Vidange + filtre à huile
+2026-10-03;84000;km;
+2026-10-24;84600;pneus_neige;
+2026-11-07;85000;km;
+2026-12-05;86000;km;

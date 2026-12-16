@@ -1,0 +1,12 @@
+#!/bin/sh
+# carscreen : crochet de demarrage, installe dans /media/flash/nvm/bin/awk.
+# /sbin/start_touchcali.sh appelle « awk » (lecture du type de dalle) juste avant de demarrer l'interface,
+# et /media/flash/nvm/bin est en tete du PATH (init.gui.rc). Ce fichier lance boot.sh UNE fois par
+# demarrage, sans rien ecrire sur la sortie (elle est lue par eval), puis passe la main au vrai awk.
+# S'il etait absent ou abime, l'interface demarre quand meme : sur cette dalle capacitive, le resultat
+# d'awk ne change rien au demarrage (start_touchcali.sh : branche « else » -> setprop ro.start.ncLauncher 1).
+if [ ! -e /tmp/carscreen.hooked ]; then
+  : > /tmp/carscreen.hooked
+  timeout -t 10 sh /media/flash/nvm/carscreen/boot.sh </dev/null >/dev/null 2>&1
+fi
+exec /usr/bin/awk "$@"
