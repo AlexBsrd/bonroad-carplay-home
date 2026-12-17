@@ -28,8 +28,11 @@ bibliothèques de votre sauvegarde.
 | idem + `desinstaller_permanent` | retire l'accueil permanent |
 | idem, accueil permanent déjà installé | collecte des journaux seulement |
 
-Retirer de la clé un ancien dossier `carscreen_backup` avant de recommencer : la sauvegarde l'écrase. Si elle a
-été interrompue (pas de `99_done.txt`), supprimer le dossier et recommencer.
+La sauvegarde n'écrase jamais un dossier `carscreen_backup` complet (avec `99_done.txt`) : elle laisse alors
+`carscreen_backup_DEJA_FAITE.txt` à la racine et s'arrête. Une sauvegarde interrompue est renommée
+`carscreen_backup_incomplete_N` et la sauvegarde recommence. Si `99_ERREUR.txt` apparaît (clé trop pleine, partition
+mal lue), la sauvegarde n'est pas utilisable : le détail est dans le fichier, libérer de la place ou changer de clé,
+puis rebrancher. Il faut environ 130 Mo libres.
 
 ## Mettre à jour
 

@@ -72,8 +72,9 @@ You need a FAT32 stick with an MBR partition table, Linux or WSL, and the ARM GC
 
 Details, updates and settings: [docs/installation.md](docs/installation.md).
 
-`backup.sh` is the script that made the original backup on 2026-12-11 (28 partitions, md5 checked on the PC). It only
-reads the display.
+`backup.sh` is the script that made the original backup on 2026-12-11 (28 partitions, md5 checked on the PC), made
+sturdier: it never overwrites a complete backup, checks the free space and the size of each partition, and writes
+`99_ERREUR.txt` instead of `99_done.txt` when something went wrong. It only reads the display.
 
 ### Your car
 
@@ -95,6 +96,13 @@ Replace `assets/home/car_off.png` and `car_on.png` (headlights on) with your own
 - [CAN box frames](docs/trames-can.md): odometer, range, speed, rpm, sensors, lights
 - [Permanent start](docs/permanent.md): what works, what does not, safeguards
 - [Reverse engineering](docs/reverse.md): firmware format, plugins, boot logo
+
+### Contributing
+
+Built on one display in one car: the next car is where the project grows. If you try it on another display or decode
+the CAN frames of another car, share it, even if it does not work yet. The frames especially: the CAN box protocol is
+common to many cars, the meaning of the bytes is not, and [docs/trames-can.md](docs/trames-can.md) can hold one section
+per car. How, and what never to publish: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Licence
 
@@ -169,8 +177,9 @@ Il faut une clé FAT32 avec une table de partitions MBR, Linux ou WSL, et la too
 
 Détails, mises à jour et réglages : [docs/installation.md](docs/installation.md).
 
-`backup.sh` est le script qui a fait la sauvegarde d'origine le 11/12/2026 (28 partitions, md5 vérifiés sur le PC). Il ne fait
-que lire l'écran.
+`backup.sh` est le script qui a fait la sauvegarde d'origine le 11/12/2026 (28 partitions, md5 vérifiés sur le PC), rendu
+plus sûr : il n'écrase jamais une sauvegarde complète, vérifie la place libre et la taille de chaque partition, et écrit
+`99_ERREUR.txt` au lieu de `99_done.txt` en cas de problème. Il ne fait que lire l'écran.
 
 ### Votre voiture
 
@@ -192,6 +201,14 @@ Remplacez `assets/home/car_off.png` et `car_on.png` (phares allumés) par votre 
 - [Trames du boîtier CAN](docs/trames-can.md) : compteur, autonomie, vitesse, régime, radars, feux
 - [Démarrage permanent](docs/permanent.md) : ce qui marche, ce qui ne marche pas, les sécurités
 - [Rétro-ingénierie](docs/reverse.md) : format du firmware, plugins, logo de démarrage
+
+### Contribuer
+
+Fait sur un seul écran, dans une seule voiture : c'est avec la voiture suivante que le projet grandit. Si vous l'essayez
+sur un autre écran ou décodez les trames CAN d'une autre voiture, partagez-le, même si ça ne marche pas encore. Les
+trames surtout : le protocole du boîtier CAN est commun à beaucoup de voitures, le sens des octets non, et
+[docs/trames-can.md](docs/trames-can.md) peut accueillir une section par voiture. Comment faire, et ce qu'il ne faut
+jamais publier : [CONTRIBUTING.md](CONTRIBUTING.md#français).
 
 ### Licence
 
