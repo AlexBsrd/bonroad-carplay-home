@@ -1,27 +1,28 @@
 #!/bin/sh
-# carscreen : sauvegarde complete de la flash de l'ecran sur la cle USB. LECTURE SEULE pour l'ecran.
-# Copier ce fichier a la racine d'une cle FAT32 sous le nom « gemn_auto.sh », brancher la cle une fois
-# l'ecran demarre, attendre 99_done.txt (environ une minute, 130 Mo).
-# ATTENTION : mtd*-nvm.bin et mtd*-userdata.bin contiennent vos donnees personnelles (appairages
-# Bluetooth, Wi-Fi). Ne jamais publier cette sauvegarde, qui contient aussi le logiciel du fabricant.
+# carscreen SAUVEGARDE. Lecture seule : lit les partitions de l'ecran et les copie
+# sur la cle. N'ECRIT RIEN dans la memoire de l'ecran.
+# Lance automatiquement par /etc/usb_action a l'insertion de la cle.
+# Copier a la racine d'une cle FAT32 sous le nom gemn_auto.sh, brancher une fois l'ecran demarre,
+# attendre carscreen_backup/99_done.txt (environ 130 Mo).
+# ATTENTION : mtd*-nvm.bin et mtd*-userdata.bin contiennent vos appairages Bluetooth et le Wi-Fi.
+# Ne jamais publier cette sauvegarde, qui contient aussi le logiciel du fabricant.
 D=$(cd "$(dirname "$0")" && pwd)
-# l'ecran attend la fin de ce script : se detacher et rendre la main tout de suite
-if [ -z "$CARSCREEN_BG" ]; then CARSCREEN_BG=1 setsid sh "$0" </dev/null >/dev/null 2>&1 & exit 0; fi
 O="$D/carscreen_backup"
-[ -e "$O" ] && exit 0      # deja faite : ne jamais ecraser une sauvegarde
-mkdir -p "$O" || exit 1
-MTD=${MTD:-/proc/mtd}; DEV=${DEV:-/dev}     # surcharges pour le test sur PC
+mkdir -p "$O"
 echo "started $(date)" > "$O/00_started.txt"
-cat "$MTD" > "$O/01_mtd.txt"; cat /proc/cmdline > "$O/02_cmdline.txt"; sync
-err=0
-while IFS= read -r l; do
-  case "$l" in mtd[0-9]*) ;; *) continue ;; esac
-  m=${l%%:*}; n=${l#*\"}; n=${n%\"*}
-  src=$DEV/${m}ro; [ -e "$src" ] || src=$DEV/$m
-  dd if="$src" of="$O/$m-$n.bin" bs=128k 2>> "$O/09_dd_errors.txt" || { echo "ERREUR $m" >> "$O/09_dd_errors.txt"; err=1; }
+cat /proc/mtd      > "$O/01_mtd.txt"      2>&1
+cat /proc/cmdline  > "$O/02_cmdline.txt"  2>&1
+: > "$O/09_dd_errors.txt"
+
+# Pour chaque partition mtdN, copier son contenu brut sur la cle.
+for M in $(grep -o '^mtd[0-9]*' /proc/mtd); do
+  N=$(grep "^$M:" /proc/mtd | sed 's/.*"\(.*\)".*/\1/' | tr -d ' /')
+  dd if=/dev/$M of="$O/$M-$N.bin" bs=131072 2>> "$O/09_dd_errors.txt"
   sync
-done < "$MTD"
-md5sum "$O"/mtd*.bin > "$O/10_md5.txt"; sync
-# 99_done.txt seulement si toutes les partitions ont ete lues
-if [ $err = 0 ]; then echo "done $(date)" > "$O/99_done.txt"; else echo "voir 09_dd_errors.txt" > "$O/99_ERREUR.txt"; fi
+done
+
+md5sum "$O"/*.bin > "$O/10_md5.txt" 2>&1
+ls -l "$O"        > "$O/11_list.txt" 2>&1
+sync
+echo "done $(date)" > "$O/99_done.txt"
 sync

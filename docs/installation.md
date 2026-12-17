@@ -28,8 +28,8 @@ bibliothèques de votre sauvegarde.
 | idem + `desinstaller_permanent` | retire l'accueil permanent |
 | idem, accueil permanent déjà installé | collecte des journaux seulement |
 
-La sauvegarde n'écrase jamais un dossier `carscreen_backup` existant. Si elle a été interrompue (pas de
-`99_done.txt`), supprimer le dossier et recommencer.
+Retirer de la clé un ancien dossier `carscreen_backup` avant de recommencer : la sauvegarde l'écrase. Si elle a
+été interrompue (pas de `99_done.txt`), supprimer le dossier et recommencer.
 
 ## Mettre à jour
 

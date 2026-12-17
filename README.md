@@ -72,8 +72,8 @@ You need a FAT32 stick with an MBR partition table, Linux or WSL, and the ARM GC
 
 Details, updates and settings: [docs/installation.md](docs/installation.md).
 
-`backup.sh` was rewritten for this repository from the traces of the original backup. It is read-only for the display and
-tested on a PC, not yet on a display.
+`backup.sh` is the script that made the original backup on 2026-12-11 (28 partitions, md5 checked on the PC). It only
+reads the display.
 
 ### Your car
 
@@ -169,8 +169,8 @@ Il faut une clé FAT32 avec une table de partitions MBR, Linux ou WSL, et la too
 
 Détails, mises à jour et réglages : [docs/installation.md](docs/installation.md).
 
-`backup.sh` a été réécrit pour ce dépôt d'après les traces de la sauvegarde d'origine. Il ne fait que lire l'écran. Il est testé
-sur PC, pas encore sur un écran.
+`backup.sh` est le script qui a fait la sauvegarde d'origine le 11/12/2026 (28 partitions, md5 vérifiés sur le PC). Il ne fait
+que lire l'écran.
 
 ### Votre voiture
 
