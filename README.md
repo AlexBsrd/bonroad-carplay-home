@@ -1,4 +1,4 @@
-# BONROAD CarPlay display: custom home / accueil sur mesure (BMW X1 E84)
+# BONROAD CarPlay / Android Auto display: custom home / accueil sur mesure (BMW X1 E84)
 
 **[English](#english)** · **[Français](#français)** · **[Screenshots / Captures](#screenshots--captures)**
 
@@ -8,7 +8,7 @@
 
 ## English
 
-This project replaces the stock home of an aftermarket 10.25" CarPlay display with our own: the car, range,
+This project replaces the stock home of an aftermarket 10.25" wireless CarPlay / Android Auto display (head unit) with our own: the car, range,
 fuel, outside temperature, a service logbook, parking sensors drawn over CarPlay. It starts with the car,
 without reflashing any system partition, and can be removed with a USB stick.
 
@@ -30,8 +30,9 @@ Tested on **one** display only:
 | SoC | Sunplus "Gemini" SPHE8368, ARMv7, Linux 4.9.217 |
 | UI | Qt 5.3.2 (vendor-modified) on DirectFB |
 
-Other displays with the same SoC may be close, but the plugin depends on the exact binary layout of the vendor
-libraries. Make the backup first: if `tools/extract-backup.sh` or the build fails, stop there.
+Your display is probably a close relative if its firmware updates come as `GEMINI_PACK.BIN` and `ISPBOOOT.BIN`
+(ours: vendor package `QD505-QD517-bmw-QA2-S6`). The same hardware is often sold under other brands and for other cars. Other displays with the same SoC may be close, but the
+plugin depends on the exact binary layout of the vendor libraries. Make the backup first: if `tools/extract-backup.sh` or the build fails, stop there.
 
 ### How it works
 
@@ -111,7 +112,7 @@ vendor's interface and a car picture that belong to their owners: they are not c
 
 ## Français
 
-Ce projet remplace l'accueil d'origine d'un écran CarPlay 10,25" par le nôtre : la voiture, l'autonomie, le
+Ce projet remplace l'accueil d'origine d'un écran CarPlay / Android Auto sans fil 10,25" par le nôtre : la voiture, l'autonomie, le
 réservoir, la température extérieure, un carnet d'entretien, et les radars par-dessus CarPlay. Il démarre avec la
 voiture, sans réécrire de partition système, et s'enlève avec une clé USB.
 
@@ -133,8 +134,10 @@ Testé sur **un seul** écran :
 | SoC | Sunplus « Gemini » SPHE8368, ARMv7, Linux 4.9.217 |
 | Interface | Qt 5.3.2 (modifié par le fabricant) sur DirectFB |
 
-D'autres écrans avec le même SoC peuvent être proches, mais le plugin dépend de l'organisation binaire exacte des
-bibliothèques du fabricant. Commencez par la sauvegarde : si `tools/extract-backup.sh` ou la compilation échoue,
+Votre écran est sans doute un proche parent si ses mises à jour arrivent sous forme de `GEMINI_PACK.BIN` et
+`ISPBOOOT.BIN` (le nôtre : paquet du fabricant `QD505-QD517-bmw-QA2-S6`). Le même matériel est souvent vendu sous
+d'autres marques et pour d'autres voitures. D'autres écrans avec le même SoC peuvent être proches, mais le plugin dépend
+de l'organisation binaire exacte des bibliothèques du fabricant. Commencez par la sauvegarde : si `tools/extract-backup.sh` ou la compilation échoue,
 arrêtez-vous là.
 
 ### Comment ça marche
